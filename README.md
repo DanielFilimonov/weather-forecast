@@ -1,4 +1,4 @@
-# **Рисовальная доска**
+# **Прогноз погоды**
  
 ![Static Badge](https://img.shields.io/badge/JavaScript-%23FFFF00?logo=JavaScript&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/HTML-orange)
@@ -10,10 +10,10 @@
 ___
 
 ## **Запуск приложения**
-> Перейти по ссылке: https://danielfilimonov.github.io/Drowing-app/
+> Перейти по ссылке: https://danielfilimonov.github.io/weather-forecast/
  
 ___
 
 
 ## Демонстрация работы приложения
-![Изображение](./readme/Demonstration.gif "Изображение приложения")
+![Изображение](./readme/illustr.gif "Изображение приложения")
